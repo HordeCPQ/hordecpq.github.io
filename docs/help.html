@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HordeCPQ help guide</title>
+  <meta name="description" content="How to join, host and queue Horde battleground premades with the HordeCPQ addon.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="compact">
+    <div class="wrap">
+      <p><a href="./">Back to HordeCPQ</a></p>
+      <h1>Help guide</h1>
+      <p class="lead">How to join a premade, host your own, and queue every party together.</p>
+      <nav aria-label="Guide sections">
+        <ul>
+          <li><a href="#start">Before you start</a></li>
+          <li><a href="#join">Join a session</a></li>
+          <li><a href="#solo">Sign up solo</a></li>
+          <li><a href="#host">Host a session</a></li>
+          <li><a href="#fill">Fill your parties</a></li>
+          <li><a href="#queue">Queue together</a></li>
+          <li><a href="#pop">When the queue pops</a></li>
+          <li><a href="#trouble">Troubleshooting</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="start">
+      <h2>Before you start</h2>
+      <p><a href="./#install">Install the addon</a>, log in on a Horde character, and type <code>/hcpq</code> or click the minimap button to open the window.</p>
+      <p>A <strong>session</strong> is two or three normal five-player parties that plan to queue at the same time. They stay separate parties. Every party leader needs the addon.</p>
+    </section>
+
+    <section id="join">
+      <h2>Join a session</h2>
+      <figure>
+        <img src="images/sessions.png" alt="The Sessions tab, with ongoing sessions on the left and the selected session's parties on the right.">
+        <figcaption>The Sessions tab. Sessions marked LFM are looking for more players.</figcaption>
+      </figure>
+      <ol>
+        <li>Open the <strong>Sessions</strong> tab and click a session to see its parties and the roles it needs.</li>
+        <li>Choose how to join:
+          <ul>
+            <li><strong>Apply</strong> asks for an open spot.</li>
+            <li><strong>Join Bench</strong> puts you in line, first come, first served, for a later game.</li>
+            <li><strong>Join Party</strong> claims an open party slot for you and your group. You must be the party leader.</li>
+          </ul>
+        </li>
+        <li>If you applied or joined the bench, wait for a party leader to invite you.</li>
+      </ol>
+      <p>If someone gave you a session ID, paste it at the top of the tab and click <strong>Join Session</strong>. Private sessions are not listed, so you need the ID or a party invite to get into one.</p>
+    </section>
+
+    <section id="solo">
+      <h2>Sign up solo</h2>
+      <figure>
+        <img src="images/lfg.png" alt="The LFG tab, with the sign-up form on the left and the list of players looking on the right.">
+        <figcaption>The LFG tab when you are not in a session.</figcaption>
+      </figure>
+      <ol>
+        <li>Leave your party if you are in one, then open the <strong>LFG</strong> tab.</li>
+        <li>Pick your role and battlegrounds. Leave every battleground unchecked if you will play any of them.</li>
+        <li>Add a note if you like, then click <strong>Sign Up</strong>.</li>
+      </ol>
+      <p>Leaders can now see your role, spec, level, item level, PvP rank and zone. Click <strong>Stop Looking</strong> to remove your listing.</p>
+    </section>
+
+    <section id="host">
+      <h2>Host a session</h2>
+      <figure>
+        <img src="images/new-session.png" alt="The New Session dialog, with battleground, session setup, visibility and note options.">
+        <figcaption>The New Session dialog.</figcaption>
+      </figure>
+      <ol>
+        <li>In the <strong>Sessions</strong> tab, click <strong>New Session</strong>. If you are in a party, you must be its leader.</li>
+        <li>Pick a battleground and either 2x5 (10 players) or 3x5 (15 players).</li>
+        <li>Check <strong>Private Session</strong> to hide it from the list, or <strong>Mark as LFM</strong> to show that you need players.</li>
+        <li>Click <strong>Create</strong>. You become the leader of Party 1.</li>
+        <li>Click <strong>Copy ID</strong> and send the session ID to your other party leaders.</li>
+      </ol>
+      <p>You can change these settings later with <strong>Edit</strong> in the Active Session tab.</p>
+    </section>
+
+    <section id="fill">
+      <h2>Fill your parties</h2>
+      <figure>
+        <img src="images/active-session.png" alt="The Active Session tab, with a column for each party above the applicants and bench area.">
+        <figcaption>The Active Session tab, with parties on top and applicants and bench below.</figcaption>
+      </figure>
+      <p>Party leaders can add players in several ways:</p>
+      <ul>
+        <li>Click <strong>Invite</strong> beside an applicant or bench player. Right-click the player to choose a party.</li>
+        <li>Type a name at the bottom and click <strong>Add</strong>. Separate several names with commas.</li>
+        <li>Invite someone from the list in the LFG tab.</li>
+        <li>Right-click a player in the game and choose <strong>HordeCPQ: Invite</strong>.</li>
+      </ul>
+      <p>Invites go to your own party first, then to another party with room. Members who are not leaders can suggest players instead.</p>
+
+      <h3>Ask for specific roles</h3>
+      <figure>
+        <img src="images/lfm.png" alt="The LFG tab while hosting, with needed roles on the left and players looking on the right.">
+        <figcaption>The LFG tab while you host a session.</figcaption>
+      </figure>
+      <p>The host can open the <strong>LFG</strong> tab, check <strong>Mark Session as LFM</strong>, and add the roles and classes the session needs. Players who fit move to the top of the list.</p>
+
+      <h3>Talk to every party</h3>
+      <p>Each session has its own chat channel, and the addon joins it for you. <strong>Share Chat</strong> posts the join command in party chat for members without the addon.</p>
+    </section>
+
+    <section id="queue">
+      <h2>Queue together</h2>
+      <ol>
+        <li>Each party leader talks to a battlemaster for the same battleground and <strong>leaves that window open</strong>. Do not join the queue yourself.</li>
+        <li>Check the status line near the top of the Active Session tab. It shows what is missing, or <strong>Ready to queue</strong>.</li>
+        <li>Click <strong>Ready Check</strong> if you want to confirm everyone is there.</li>
+        <li>One leader clicks <strong>Start Queue</strong>. An 8-second countdown starts for every party.</li>
+        <li>Keep the battlemaster window open. At zero, the addon queues each party. If it tells you to click the battlemaster option, click it right away.</li>
+      </ol>
+      <p>Parties land together most often when every leader has under 40 ms ping and is within 10 ms of the others. The status line suggests a different leader when that would help.</p>
+    </section>
+
+    <section id="pop">
+      <h2>When the queue pops</h2>
+      <p>Wait a few seconds before you enter. The button reads <strong>Checking Queue</strong> while the addon compares the parties.</p>
+      <dl>
+        <dt>"Same battleground"</dt>
+        <dd>Press Enter Battle.</dd>
+        <dt>"Different battlegrounds", or any message to leave the queue</dt>
+        <dd>Do not enter. Press Leave Queue, then have the leaders open their battlemasters and start again.</dd>
+        <dt>"Queued too far apart"</dt>
+        <dd>This can appear before the pop. Leaders should leave the queue and try again.</dd>
+      </dl>
+      <p>Leaders' addons also post the result in party chat, so members without the addon should wait for that message.</p>
+    </section>
+
+    <section id="trouble">
+      <h2>Troubleshooting</h2>
+      <dl>
+        <dt>Start Queue is grayed out</dt>
+        <dd>Hover over it to see why. Usually a leader has not opened a battlemaster, the leaders are at different battlegrounds, or someone is offline or has Deserter. You also need at least two parties.</dd>
+        <dt>I don't see Start Queue</dt>
+        <dd>Only party leaders in the session have it.</dd>
+        <dt>The countdown stopped</dt>
+        <dd>A leader closed the battlemaster window, canceled, or did not respond in time. Reopen the battlemasters and start again.</dd>
+        <dt>It says I am still in a raid</dt>
+        <dd>Convert the raid to a party. Each group has to be a normal party of five or fewer.</dd>
+        <dt>Sign Up is grayed out</dt>
+        <dd>Leave your party first. LFG sign-up is for solo players.</dd>
+        <dt>Session chat won't join</dt>
+        <dd>The game allows 10 chat channels. Leave one with <code>/leave</code> and its name, then click Join Chat.</dd>
+        <dt>Can I look around without bothering anyone?</dt>
+        <dd>Yes. Type <code>/hcpq test</code> to open a practice session with made-up players, and <code>/hcpq test off</code> to end it. Starting a queue at a battlemaster in test mode still puts you in the real queue.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Still stuck? <a href="https://github.com/HordeCPQ/HordeCPQ/issues">Open an issue</a>.</p>
+      <p>Not affiliated with or endorsed by Blizzard Entertainment.</p>
+    </div>
+  </footer>
+</body>
+</html>

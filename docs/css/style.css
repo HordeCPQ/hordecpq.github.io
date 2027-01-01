@@ -32,6 +32,16 @@ header {
   border-bottom: 3px solid var(--button);
 }
 
+header.compact {
+  padding: 2rem 0;
+}
+
+nav ul {
+  columns: 2;
+  margin: 1.5rem 0 0;
+  padding-left: 1.25rem;
+}
+
 .brand {
   display: flex;
   flex-wrap: wrap;
@@ -65,7 +75,7 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1rem 1.5rem;
+  gap: 1rem 1.25rem;
   margin: 2rem 0 0;
 }
 
@@ -79,16 +89,40 @@ a:focus-visible {
 }
 
 .button {
-  padding: 0.7rem 1.25rem;
+  width: 15.75rem;
+  padding: 0.7rem 1rem;
   border-radius: 4px;
   background: var(--button);
   color: #fff;
   font-weight: 600;
+  text-align: center;
   text-decoration: none;
 }
 
 .button:hover {
   background: #951d17;
+}
+
+main h3 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+figure {
+  margin: 1.5rem 0;
+}
+
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 dt {
